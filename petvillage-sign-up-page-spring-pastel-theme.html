@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetVillage - Sign Up</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #fdf6f0;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.08);
+            border: 1px solid #ffd1dc;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ff9aa2;
+            margin-bottom: 10px;
+        }
+        .logo span {
+            color: #b5ead7;
+        }
+        h1 {
+            color: #ff9aa2;
+            margin: 10px 0;
+            font-size: 28px;
+        }
+        .tagline {
+            font-style: italic;
+            color: #c7ceea;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+        h2 {
+            color: #c7ceea;
+            border-bottom: 2px solid #ffd1dc;
+            padding-bottom: 10px;
+            margin-top: 20px;
+            font-size: 20px;
+        }
+        .form-group {
+            margin-bottom: 20px;
+            position: relative;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #666;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="number"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ffd1dc;
+            border-radius: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+            background-color: #fff8f8;
+        }
+        textarea {
+            height: 80px;
+            resize: vertical;
+        }
+        .required:after {
+            content: " *";
+            color: #ff9aa2;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        .optional-section {
+            background-color: #f3f9ff;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px dashed #b5ead7;
+        }
+        button {
+            background-color: #b5ead7;
+            color: #fff;
+            border: none;
+            padding: 14px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            display: block;
+            width: 100%;
+            margin-top: 20px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #a8e6cf;
+        }
+        .checkbox-group {
+            margin: 10px 0;
+        }
+        .checkbox-group label {
+            display: inline;
+            font-weight: normal;
+            margin-left: 5px;
+            color: #666;
+        }
+
+        /* Animal Icons */
+        .animal-icon {
+            position: absolute;
+            right: 10px;
+            top: 40px;
+            width: 24px;
+            height: 24px;
+            opacity: 0.7;
+        }
+        .pet-section .animal-icon {
+            content: "🐾";
+        }
+        .owner-section .animal-icon {
+            content: "👤";
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">Pet<span>Village</span> 🏡</div>
+            <h1>Join Our Community</h1>
+            <p class="tagline">Where pets and their people thrive together. 🌸</p>
+        </div>
+        <form action="#" method="post">
+
+            <!-- Owner Information Section -->
+            <div class="section owner-section">
+                <h2>👨‍👩‍👧‍👦 Owner Information</h2>
+                <div class="form-group">
+                    <label for="name" class="required">First Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="familyName" class="required">Family Name</label>
+                    <input type="text" id="familyName" name="familyName" required>
+                </div>
+                <div class="form-group">
+                    <label for="email" class="required">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone" class="required">Phone</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="address" class="required">Address</label>
+                    <input type="text" id="address" name="address" required>
+                </div>
+            </div>
+
+            <!-- Pet Information Section -->
+            <div class="section pet-section">
+                <h2>🐶 Pet Information</h2>
+                <div class="form-group">
+                    <label for="petName" class="required">Pet Name</label>
+                    <input type="text" id="petName" name="petName" required>
+                    <span class="animal-icon">🐶</span>
+                </div>
+                <div class="form-group">
+                    <label for="petType" class="required">Pet Type</label>
+                    <select id="petType" name="petType" required>
+                        <option value="">Select...</option>
+                        <option value="dog">Dog 🐕</option>
+                        <option value="cat">Cat 🐈</option>
+                        <option value="bird">Bird 🦜</option>
+                        <option value="reptile">Reptile 🦎</option>
+                        <option value="other">Other 🐹</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="petRace" class="required">Pet Race/Breed</label>
+                    <input type="text" id="petRace" name="petRace" required>
+                    <span class="animal-icon">🐕</span>
+                </div>
+                <div class="form-group">
+                    <label for="petAge" class="required">Pet Age</label>
+                    <input type="number" id="petAge" name="petAge" min="0" max="50" required>
+                    <span class="animal-icon">🎂</span>
+                </div>
+                <div class="form-group">
+                    <label for="petSex" class="required">Pet Sex</label>
+                    <select id="petSex" name="petSex" required>
+                        <option value="">Select...</option>
+                        <option value="male">Male 🏳️</option>
+                        <option value="female">Female 🏳️</option>
+                        <option value="neutered">Neutered ✂️</option>
+                        <option value="spayed">Spayed ✂️</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Optional Information Section -->
+            <div class="section optional-section">
+                <h2>✨ Optional Information</h2>
+                <div class="form-group">
+                    <label for="medicalConditions">Known Medical Conditions</label>
+                    <textarea id="medicalConditions" name="medicalConditions" placeholder="e.g., Allergies, arthritis, diabetes 🏥"></textarea>
+                    <span class="animal-icon">💉</span>
+                </div>
+                <div class="form-group">
+                    <label for="location">Location (for service area matching)</label>
+                    <input type="text" id="location" name="location" placeholder="City, Neighborhood 🗺️">
+                </div>
+                <div class="form-group">
+                    <label for="paymentMethod">Preferred Payment Method</label>
+                    <select id="paymentMethod" name="paymentMethod">
+                        <option value="">Select...</option>
+                        <option value="credit-card">Credit Card 💳</option>
+                        <option value="paypal">PayPal 💰</option>
+                        <option value="bank-transfer">Bank Transfer 🏦</option>
+                        <option value="cash">Cash 💵</option>
+                    </select>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="notificationDiscounts" name="notificationDiscounts">
+                    <label for="notificationDiscounts">Notify me about discounts and promotions 🎁</label>
+                </div>
+                <div class="form-group">
+                    <label for="microchipNumber">Microchip Number</label>
+                    <input type="text" id="microchipNumber" name="microchipNumber" placeholder="15-digit number 🏷️">
+                </div>
+                <div class="form-group">
+                    <label for="medicalRecords">Medical Records (upload or link)</label>
+                    <input type="text" id="medicalRecords" name="medicalRecords" placeholder="Link or file upload placeholder 📄">
+                </div>
+                <div class="form-group">
+                    <label for="behavioralIssues">Behavioral Issues</label>
+                    <textarea id="behavioralIssues" name="behavioralIssues" placeholder="e.g., Fear of thunder, aggression toward other dogs 😾"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="communicationMethod">Preferred Method of Communication</label>
+                    <select id="communicationMethod" name="communicationMethod">
+                        <option value="">Select...</option>
+                        <option value="email">Email ✉️</option>
+                        <option value="sms">SMS 📱</option>
+                        <option value="call">Phone Call 📞</option>
+                        <option value="app-notification">App Notification 🔔</option>
+                    </select>
+                </div>
+            </div>
+
+            <button type="submit">Join PetVillage! 🌈</button>
+        </form>
+    </div>
+</html>
